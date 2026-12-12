@@ -1,0 +1,7 @@
+# Puzzle inputs are personal and shouldn't be shared
+input.txt
+
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
